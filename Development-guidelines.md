@@ -1,5 +1,4 @@
-# Brief development guidelines for `rcognita`
-#### Branching, commiting, tagging
+## Branching, commiting, tagging
 1. Do not commit to `master`
 2. Do not branch from any existing branch other than `dev` and its sub-branches.
 3. If you are performing a small fix/adjustment, you may commit directly to `dev`.
@@ -8,14 +7,14 @@
 6. Prefix your tags with the name of the feature you're currently developing. I.e. a branch called `feature-foo` should have tags prefixed with `foo-`. Exceptions can be made when such exceptions are resonable. 
 7. The above rules do not apply to `rcognita`'s forked dependencies (i.e. `AIDynamicAction/mpldatacursor`, `AIDynamicAction/SIPPY`). Each of those repositories have a branch called `rcognita-dependency`. Just commit directly to that branch.
 
-#### Planning, reporting, issues
+## Planning, reporting, issues
 
 1. Titles of issues that regard your `feature-`/`adjustment-` branches, should be prefixed with the branch's name. I.e. "`feature-foo` Crash upon launch". Mind the backticks.
 2. It is strongly encouraged to report your current obstacles and TODOs in "Issues" even if you're the only one working on the branch. Don't forget to assign yourself. Don't hezitate to utlilize "Issues" as your personal development-notebook even if you end up creating many small issues.
 3. Issues that regard `rcognita`'s forked dependencies should only be reported in `rcognita`'s main repository.
 
 
-#### Docs
+## Docs
 1. The docs are built by running:
     ```
        cd docsrc
@@ -28,7 +27,7 @@
 
 6. Do not confuse class attributes with constructor (`__init__`) arguments, when writing docstrings.
 
-#### Merging and releasing
+## Merging and releasing
 
 1. When performing a release:
     * `git checkout dev`
@@ -59,7 +58,7 @@
     
 4. If you're accepting a merge pull request, DO NOT delete the branch. ESPECIALLY IF YOU'RE MERGING `dev` INTO `master`.
 
-#### Dependencies
+## Dependencies
 
 1. New dependencies should be added to the appropriate list in `setup.py`.
 2. Not all dependencies will necessarily be backward compatible in the future, hence, when adding a dependency, a single version should be specified with `==`.
