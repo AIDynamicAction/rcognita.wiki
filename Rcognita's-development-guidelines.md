@@ -65,9 +65,10 @@
 2. Not all dependencies will necessarily be backward compatible in the future, hence, when adding a dependency, a single version should be specified with `==`.
 3. If a potential dependency "`foo`" is not listed on PyPI or if it requires some modifications, the following steps should be performed: 
     * Fork `foo`'s repository as `AIDynamicAction` 
-    * Branch `rcognita-dependency` from forked repo's `master`
+    * Checkout the commit that corresponds to the version that you're interested in. I.e. via a version tag `git checkout vx.x.x`
+    * Branch `rcognita-dependency` from that commit and checkout that branch. If you're doing it locally, don't forget to push the branch to `origin`.
     * In `setup.py` change the `name` parameter from `"foo"` to `"foo-rcognita"`
-    * Commit necessary changes
+    * Commit necessary changes.
     * Upload to PyPI (see **Merging and releasing** #1) 
     * Add `"foo-rcognita == x.x.x"` to the list of `rcognita`'s dependencies as described in #1
     * Information about required external dependencies (the ones you install with `sudo apt-get install xxx`) should be added to `README.rst`'s "Installation" section.
