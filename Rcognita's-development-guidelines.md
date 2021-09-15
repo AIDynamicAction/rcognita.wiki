@@ -20,6 +20,7 @@
        cd docsrc
        make
     ```
+    The docs will not build unless all of `rcognita`'s dependencies are satisfied. The build log will contain around 20 warnings upon successful compilation. 
 2. Once a `feature-`/`adjustment-` is merged into `dev`, the docs should be built.
 3. Building docs before your `feature-`/`adjustemnt-` branch is merged into `dev` is discouraged, since it may complicate the upcoming merge.
 4. Do not directly edit anything within `docs` directory, unless you know exactly what you're doing. Modules can be described by editing a `""" X """` comment at the top of the module.
