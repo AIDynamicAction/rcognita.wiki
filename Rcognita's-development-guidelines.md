@@ -72,6 +72,7 @@
     * Upload to PyPI (see **Merging and releasing** #1) 
     * Add `"foo-rcognita == x.x.x"` to the list of `rcognita`'s dependencies as described in #1
     * Information about required external dependencies (the ones you install with `sudo apt-get install xxx`) should be added to `README.rst`'s "Installation" section.
+4. If you decide to introduce further updates to the forked dependency, don't forget to change the version in the forked repo's `setup.py` before trying to upload to PyPI. Naturally, you should also edit `rcognita`'s requirements accordingly in the main repo's `setup.py`.
         
 
 
