@@ -51,7 +51,7 @@
          pip-autoremove rcognita[SIPPY] -y
          pip install rcognita[SIPPY]==x.x.x
       ```
-    * If no issues occur, publish the release at github with the version tag you created earlier. The description should include "Available on PyPI via `pip3 install rcognita==x.x.x`". Make sure to delete this release (but not the tag) if any fatal flaws are discovered later.
+    * If no issues occur, publish the release at github with the version tag you created earlier. The description should include "Available on PyPI via `pip3 install rcognita==x.x.x`". Make sure you delete this release (but not the tag) if any fatal flaws are discovered later.
 
 2. The above instructions can be used to deploy `rcognita`'s forked dependencies.
 
