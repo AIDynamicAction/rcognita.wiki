@@ -16,7 +16,7 @@ It is up to you to decide, how those branches are sub-branched. Make sure you se
 
 
 ## Docs
-1. It is mandatory to document your code using [reStructuredText](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html) markup. It is advised to include a description at the top of each module, class, function and method. Exceptions can be made for auxiliary definitions that are unlikely to be dealt with by anyone other than yourself.
+1. It is mandatory to produce informative docstrings for your code using [reStructuredText](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html) markup. It is advised to write a doscstring for each module, class, function and method. Exceptions can be made for auxiliary definitions that are unlikely to be dealt with by anyone other than yourself. Be sure to make use of [info field lists](https://www.sphinx-doc.org/en/master/usage/restructuredtext/domains.html#info-field-lists).
 2. The docs are built by running:
     ```
        cd docsrc
