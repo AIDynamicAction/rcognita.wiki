@@ -16,18 +16,19 @@ It is up to you to decide, how those branches are sub-branched. Make sure you se
 
 
 ## Docs
-1. The docs are built by running:
+1. It is mandatory to document your code using [reStructuredText](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html) markup. It is advised to include a description at the top of each module, class, function and method. Exceptions can be made for auxiliary definitions that are unlikely to be dealt with by anyone other than yourself.
+2. The docs are built by running:
     ```
        cd docsrc
        make
     ```
     The docs will not build unless all of `rcognita`'s dependencies are satisfied. The build log will contain around 20 warnings upon successful compilation. 
-2. Once a `feature-`/`adjustment-` is merged into `dev`, the docs should be built.
-3. Building docs before your `feature-`/`adjustemnt-` branch is merged into `dev` is discouraged, since it may complicate the upcoming merge.
-4. Do not directly edit anything within `docs` and `docsrc` directories, unless you know exactly what you're doing. Modules can be described by editing a `""" X """` comment at the top of the module.
-5. `README.rst` is integrated into docs, so keep in mind that if changes were made, you'll need to rebuild the docs (at appropriate time).
+3. Once a `feature-`/`adjustment-` is merged into `dev`, the docs should be built.
+4. Building docs before your `feature-`/`adjustemnt-` branch is merged into `dev` is discouraged, since it may complicate the upcoming merge.
+5. Do not directly edit anything within `docs` and `docsrc` directories, unless you know exactly what you're doing. Modules can be described by editing a `""" X """` comment at the top of the module.
+6. `README.rst` is integrated into docs, so keep in mind that if changes were made, you'll need to rebuild the docs (at appropriate time).
 
-6. Do not confuse class attributes with constructor (`__init__`) arguments, when writing docstrings.
+7. Do not confuse class attributes with constructor (`__init__`) arguments, when writing docstrings.
 
 ## Merging and releasing
 
