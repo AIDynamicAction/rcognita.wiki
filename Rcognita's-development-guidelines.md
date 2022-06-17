@@ -4,7 +4,6 @@
 3. If you are performing a small fix/adjustment, you may commit directly to `dev`.
 4. If you are introducing a new feature or performing a major adjustment, you should create a new branch from `dev`. The name of this newly created branch is to be prefixed by `feature-` or `adjustment-` accordingly.
 It is up to you to decide, how those branches are sub-branched. Make sure you send a merge pull request (into `dev`), once you have implemented and tested your feature/adjustment. 
-
 5. Do not use tags like `vx.x.x` and so on. Those are reserved for releases.
 6. Prefix your tags with the name of the feature you're currently developing. I.e. a branch called `feature-foo` should have tags prefixed with `foo-`. Exceptions can be made when such exceptions are resonable. 
 7. The above rules do not apply to `rcognita`'s forked dependencies (i.e. `AIDynamicAction/mpldatacursor`, `AIDynamicAction/SIPPY`). Each of those repositories have a branch called `rcognita-dependency`. Just commit directly to that branch.
