@@ -2,12 +2,7 @@
 1. Do not commit to `master`
 2. Do not branch from any existing branch other than `dev` and its sub-branches.
 3. If you are performing a small fix/adjustment, you may commit directly to `dev`.
-4. If you are introducing a new feature or performing a major adjustment, you should create a new branch from `dev`. The name of this newly created branch is to be prefixed by `feature-` or `adjustment-` accordingly. Example: if you want to implement a new controller, you'd probably want to run something along the lines of:
-```
-    git checkout dev
-    git branch feature-my-fancy-new-controller
-    git checkout feature-my-fancy-new-controller
-```
+4. If you are introducing a new feature or performing a major adjustment, you should create a new branch from `dev`. The name of this newly created branch is to be prefixed by `feature-` or `adjustment-` accordingly.
 It is up to you to decide, how those branches are sub-branched. Make sure you send a merge pull request (into `dev`), once you have implemented and tested your feature/adjustment. 
 
 5. Do not use tags like `vx.x.x` and so on. Those are reserved for releases.
