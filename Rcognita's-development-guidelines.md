@@ -8,7 +8,7 @@
     git branch feature-my-fancy-new-controller
     git checkout feature-my-fancy-new-controller
 ```
-    It is up to you to decide, how those branches are sub-branched. Make sure you send a merge pull request (into `dev`), once you have implemented and tested your feature/adjustment. 
+It is up to you to decide, how those branches are sub-branched. Make sure you send a merge pull request (into `dev`), once you have implemented and tested your feature/adjustment. 
 
 5. Do not use tags like `vx.x.x` and so on. Those are reserved for releases.
 6. Prefix your tags with the name of the feature you're currently developing. I.e. a branch called `feature-foo` should have tags prefixed with `foo-`. Exceptions can be made when such exceptions are resonable. 
